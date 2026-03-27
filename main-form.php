@@ -1,0 +1,9 @@
+<h1 class="text-[#facc15] text-center text-1xl md:text-2xl font-bold">Enquire Now</h1>
+<p class="text-[#fff] text-center mb-2">Academic Experts will assist you!</p>
+
+<?php
+
+$form_name = "Normal Form";
+?>
+
+<?php include __DIR__ . "/assets/includes/form-template.php"; ?>
